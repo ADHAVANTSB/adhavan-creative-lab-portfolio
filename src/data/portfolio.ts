@@ -61,7 +61,7 @@ export const portfolio = {
     location: 'Chennai, India',
     email: 'adhavan@example.com',
     availability: 'Open to opportunities',
-    resumeUrl: '/files/adhavan-resume-placeholder.pdf',
+    resumeUrl: `${import.meta.env.BASE_URL}files/adhavan-resume-placeholder.pdf`,
     socials: [
       { label: 'GitHub', url: 'https://github.com/', icon: 'github' },
       { label: 'LinkedIn', url: 'https://www.linkedin.com/', icon: 'linkedin' },

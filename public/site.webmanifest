@@ -3,19 +3,19 @@
   "short_name": "Adhavan",
   "description": "Portfolio of Adhavan T S B, an AI engineer and full-stack developer building AI-driven products, scalable web applications and data solutions.",
   "lang": "en",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#040814",
   "theme_color": "#040814",
   "icons": [
     {
-      "src": "/icons/icon-192.png",
+      "src": "icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/icons/icon-512.png",
+      "src": "icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }

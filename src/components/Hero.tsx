@@ -87,8 +87,8 @@ export default function Hero() {
     <section className="hero" id="home" ref={root}>
       <img
         className="hero-bg"
-        src="/images/mountain-lake-bg-1200.jpg"
-        srcSet="/images/mountain-lake-bg-1200.jpg 1200w, /images/mountain-lake-bg.jpg 2400w"
+        src={`${import.meta.env.BASE_URL}images/mountain-lake-bg-1200.jpg`}
+        srcSet={`${import.meta.env.BASE_URL}images/mountain-lake-bg-1200.jpg 1200w, ${import.meta.env.BASE_URL}images/mountain-lake-bg.jpg 2400w`}
         sizes="100vw"
         width={2400}
         height={1500}
