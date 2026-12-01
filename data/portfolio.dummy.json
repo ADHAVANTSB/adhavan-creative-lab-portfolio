@@ -1,0 +1,131 @@
+{
+  "profile": {
+    "name": "Alex Morgan",
+    "role": "AI Engineer / Full Stack Developer",
+    "headline": "Building AI-driven products, scalable web applications and data solutions.",
+    "location": "Chennai, India",
+    "email": "alex.morgan@example.com",
+    "availability": "Open to opportunities",
+    "resumeUrl": "/files/alex-morgan-resume.pdf",
+    "socials": {
+      "github": "https://github.com/",
+      "linkedin": "https://www.linkedin.com/"
+    }
+  },
+  "navigation": [
+    "Home",
+    "About",
+    "AI Lab",
+    "Projects",
+    "Experience",
+    "Contact"
+  ],
+  "featureCards": [
+    {
+      "title": "About",
+      "description": "My background and focus areas.",
+      "icon": "user",
+      "target": "#about"
+    },
+    {
+      "title": "AI Lab",
+      "description": "Explore AI workflows and use cases.",
+      "icon": "cpu",
+      "target": "#ai-lab"
+    },
+    {
+      "title": "Projects",
+      "description": "Real-world applications I've built.",
+      "icon": "layers",
+      "target": "#projects"
+    },
+    {
+      "title": "Experience",
+      "description": "My professional journey.",
+      "icon": "route",
+      "target": "#experience"
+    },
+    {
+      "title": "Contact",
+      "description": "Let's build something together.",
+      "icon": "send",
+      "target": "#contact"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Voice AI Assistant",
+      "description": "A conversational assistant with speech input, tool calling and multilingual responses.",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "LLM"
+      ],
+      "status": "Demo available",
+      "url": "#"
+    },
+    {
+      "title": "Document Intelligence",
+      "description": "Document ingestion, OCR extraction, structured output and review workflow.",
+      "tags": [
+        "Python",
+        "OCR",
+        "Azure"
+      ],
+      "status": "Case study",
+      "url": "#"
+    },
+    {
+      "title": "Healthcare Booking Platform",
+      "description": "A secure appointment and patient workflow application.",
+      "tags": [
+        "C#",
+        ".NET",
+        "Angular",
+        "SQL"
+      ],
+      "status": "Case study",
+      "url": "#"
+    },
+    {
+      "title": "Data Platform Modernisation",
+      "description": "A sample migration and analytics engineering case study.",
+      "tags": [
+        "Azure",
+        "SQL",
+        "Data Engineering"
+      ],
+      "status": "Case study",
+      "url": "#"
+    }
+  ],
+  "skills": [
+    "Python",
+    "FastAPI",
+    "LLMs",
+    "RAG",
+    "AI Agents",
+    "C#",
+    ".NET",
+    "Angular",
+    "TypeScript",
+    "Azure",
+    "SQL Server",
+    "Docker"
+  ],
+  "experience": [
+    {
+      "role": "AI Engineer / Full Stack Developer",
+      "company": "Example Technology Company",
+      "period": "2024 \u2014 Present",
+      "description": "Replace this sample with verified responsibilities and outcomes."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Example Studio",
+      "period": "2022 \u2014 2024",
+      "description": "Replace this sample with verified responsibilities and outcomes."
+    }
+  ],
+  "disclaimer": "All profile details are dummy placeholders. Replace with the portfolio owner's verified information before publishing."
+}

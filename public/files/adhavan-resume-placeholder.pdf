@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 612 >>
+stream
+BT /F2 24 Tf 72 760 Td (Adhavan T S B) Tj ET
+BT /F1 11 Tf 72 740 Td (AI Engineer / Full Stack Developer) Tj ET
+BT /F1 9 Tf 72 724 Td (Chennai, India  |  adhavan@example.com) Tj ET
+BT /F1 10 Tf 72 680 Td (PLACEHOLDER RESUME) Tj ET
+BT /F1 10 Tf 72 662 Td (Replace this file with the portfolio owner's real resume before publishing.) Tj ET
+BT /F1 10 Tf 72 644 Td (The portfolio links to this path from the Experience and Contact sections.) Tj ET
+BT /F1 10 Tf 72 626 Td (Suggested filename: public/files/adhavan-resume.pdf) Tj ET
+BT /F1 10 Tf 72 608 Td (Then update profile.resumeUrl in src/data/portfolio.ts.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1059
+%%EOF

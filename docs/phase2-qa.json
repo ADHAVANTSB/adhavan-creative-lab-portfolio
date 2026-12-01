@@ -1,0 +1,310 @@
+{
+  "baseUrl": "http://localhost:4173",
+  "desktop": {
+    "layout": {
+      "viewport": [
+        1440,
+        1000
+      ],
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 5340,
+      "overflow": [
+        {
+          "tag": "IMG",
+          "cls": "hero-bg",
+          "right": 1454
+        }
+      ],
+      "canvasCount": 1,
+      "posterCount": 0,
+      "heroImage": "http://localhost:4173/images/mountain-lake-bg.jpg",
+      "toggleVisible": false,
+      "deadAnchors": 0,
+      "missingTargets": []
+    },
+    "performance": {
+      "domContentLoaded": 314,
+      "load": 316,
+      "transferBytes": 1344,
+      "resources": {
+        "link": {
+          "count": 4,
+          "bytes": 459328
+        },
+        "script": {
+          "count": 2,
+          "bytes": 352398
+        },
+        "other": {
+          "count": 1,
+          "bytes": 913
+        }
+      },
+      "orbChunk": {
+        "bytes": 243502,
+        "duration": 274
+      },
+      "lcp": 2856,
+      "lcpElement": "P.hero-eyebrow",
+      "largestResources": [
+        {
+          "name": "mountain-lake-bg.jpg",
+          "type": "link",
+          "bytes": 365602,
+          "start": 54,
+          "duration": 93
+        },
+        {
+          "name": "OrbScene-BRAj5qDw.js",
+          "type": "script",
+          "bytes": 243502,
+          "start": 2036,
+          "duration": 274
+        },
+        {
+          "name": "index-BTAuMRe1.js",
+          "type": "script",
+          "bytes": 108896,
+          "start": 54,
+          "duration": 146
+        },
+        {
+          "name": "inter-latin.woff2",
+          "type": "link",
+          "bytes": 48556,
+          "start": 54,
+          "duration": 59
+        },
+        {
+          "name": "cormorant-garamond-latin.woff2",
+          "type": "link",
+          "bytes": 37940,
+          "start": 53,
+          "duration": 46
+        },
+        {
+          "name": "index-CZPNZ0z5.css",
+          "type": "link",
+          "bytes": 7230,
+          "start": 54,
+          "duration": 75
+        }
+      ],
+      "cls": 0,
+      "longTasks": 6,
+      "longTaskMs": 3997
+    },
+    "nav": [
+      "Home",
+      "About",
+      "AI Lab",
+      "Projects",
+      "Experience",
+      "Contact"
+    ],
+    "meta": {
+      "title": "Adhavan T S B — AI Engineer & Full Stack Developer",
+      "description": "Portfolio of Adhavan T S B, an AI engineer and full-stack developer building AI-driven products, scalable web applications and data solutions.",
+      "ogImage": "/images/og-image.jpg",
+      "twitterCard": "summary_large_image",
+      "canonical": null,
+      "jsonLd": true
+    },
+    "aboutNav": {
+      "active": "About",
+      "top": 92
+    },
+    "labCta": {
+      "active": "AI Lab",
+      "top": 92
+    },
+    "labSimulation": {
+      "status": "Complete",
+      "steps": "3 / 3 steps",
+      "output": "Intent resolved, one slot change proposed, and a confirmation read back to the caller.",
+      "simulatedLabels": 4
+    },
+    "projectModal": {
+      "open": true,
+      "labelledby": "project-dialog-title",
+      "describedby": "project-dialog-overview",
+      "title": "Voice AI Assistant",
+      "note": "Sample case study — replace with verified project details before publishing.",
+      "escapeClosed": true,
+      "focusReturned": "project-open"
+    },
+    "contact": {
+      "email": "mailto:adhavan@example.com",
+      "links": [
+        {
+          "href": "https://github.com/",
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "label": "GitHub: github.com (opens in a new tab)"
+        },
+        {
+          "href": "https://www.linkedin.com/",
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "label": "LinkedIn: linkedin.com (opens in a new tab)"
+        },
+        {
+          "href": "/files/adhavan-resume-placeholder.pdf",
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "label": "Download résumé PDF (opens in a new tab)"
+        }
+      ]
+    },
+    "bottomActive": "Contact",
+    "consoleErrors": []
+  },
+  "tablet": {
+    "layout": {
+      "viewport": [
+        834,
+        1112
+      ],
+      "clientWidth": 834,
+      "scrollWidth": 834,
+      "scrollHeight": 6318,
+      "overflow": [
+        {
+          "tag": "IMG",
+          "cls": "hero-bg",
+          "right": 842
+        },
+        {
+          "tag": "A",
+          "cls": "feature-card",
+          "right": 940
+        },
+        {
+          "tag": "SPAN",
+          "cls": "feature-title",
+          "right": 921
+        },
+        {
+          "tag": "SPAN",
+          "cls": "feature-desc",
+          "right": 921
+        },
+        {
+          "tag": "A",
+          "cls": "feature-card",
+          "right": 1172
+        },
+        {
+          "tag": "svg",
+          "cls": "[object SVGAnimatedString]",
+          "right": 992
+        },
+        {
+          "tag": "path",
+          "cls": "[object SVGAnimatedString]",
+          "right": 990
+        },
+        {
+          "tag": "path",
+          "cls": "[object SVGAnimatedString]",
+          "right": 990
+        }
+      ],
+      "canvasCount": 0,
+      "posterCount": 1,
+      "heroImage": "http://localhost:4173/images/mountain-lake-bg-1200.jpg",
+      "toggleVisible": true,
+      "deadAnchors": 0,
+      "missingTargets": []
+    },
+    "consoleErrors": []
+  },
+  "mobile": {
+    "layout": {
+      "viewport": [
+        390,
+        844
+      ],
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 6427,
+      "overflow": [
+        {
+          "tag": "IMG",
+          "cls": "hero-bg",
+          "right": 394
+        },
+        {
+          "tag": "A",
+          "cls": "feature-card",
+          "right": 460
+        },
+        {
+          "tag": "SPAN",
+          "cls": "feature-title",
+          "right": 441
+        },
+        {
+          "tag": "SPAN",
+          "cls": "feature-desc",
+          "right": 441
+        },
+        {
+          "tag": "A",
+          "cls": "feature-card",
+          "right": 686
+        },
+        {
+          "tag": "svg",
+          "cls": "[object SVGAnimatedString]",
+          "right": 512
+        },
+        {
+          "tag": "path",
+          "cls": "[object SVGAnimatedString]",
+          "right": 510
+        },
+        {
+          "tag": "path",
+          "cls": "[object SVGAnimatedString]",
+          "right": 510
+        }
+      ],
+      "canvasCount": 0,
+      "posterCount": 1,
+      "heroImage": "http://localhost:4173/images/mountain-lake-bg-1200.jpg",
+      "toggleVisible": true,
+      "deadAnchors": 0,
+      "missingTargets": []
+    },
+    "drawer": {
+      "expandedBefore": "false",
+      "open": {
+        "expanded": "true",
+        "links": 7
+      },
+      "afterLink": {
+        "expanded": "false",
+        "projectsTop": 92
+      }
+    },
+    "consoleErrors": []
+  },
+  "fallback": {
+    "reducedMotion": {
+      "canvases": 0,
+      "posters": 1,
+      "reveals": 17,
+      "visibleReveals": 17
+    },
+    "noWebgl": {
+      "canvases": 0,
+      "posters": 1
+    },
+    "lowCore": {
+      "canvases": 0,
+      "posters": 1
+    }
+  }
+}
